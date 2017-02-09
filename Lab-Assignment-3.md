@@ -43,8 +43,6 @@ the result from the search is,
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/search_1.png)
 
-![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/search.png)
-
 The review of the selected option is displayed as,
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/review.png)
@@ -59,11 +57,19 @@ put together
 
 3) UI/UX design using Wireframes
 
+HOME
+
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/Wireframe_Home_page.png)
+
+MASHUP
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/Wireframe_Food.png)
 
+REVIEW
+
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/Wireframe_Review.png)
+
+MENU
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/Wireframe_menu.png)
 
