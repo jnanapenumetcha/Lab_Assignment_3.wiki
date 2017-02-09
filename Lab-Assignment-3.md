@@ -21,6 +21,8 @@ After logging in, we have a log out option as well.
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/AfterLogin.png)
 
+![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/SideBar.png)
+
  If the user chooses to login through google,then
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/google_login.png)
@@ -38,6 +40,8 @@ As the user begins to enter required details,
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/details.png)
 
 the result from the search is,
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/search_1.png)
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/search.png)
 
@@ -62,3 +66,5 @@ put together
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/Wireframe_Review.png)
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/Wireframe_menu.png)
+
+The screenshots of the client id,api's and other credentials are under the documentation folder for verification.
