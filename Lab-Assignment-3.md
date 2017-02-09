@@ -15,6 +15,12 @@ If the user chooses to login through facebook, then
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/fb_login.png)
 
+![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/fb_login1.png)
+
+After logging in, we have a log out option as well.
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/AfterLogin.png)
+
  If the user chooses to login through google,then
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/google_login.png)
@@ -42,6 +48,10 @@ The review of the selected option is displayed as,
 The menu of the selected option is displayed as,
 
 ![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/Menu.png)
+
+put together
+
+![](https://github.com/jnanapenumetcha/Lab_Assignment_3/blob/master/Documentation/Images/clubbed_details.png)
 
 3) UI/UX design using Wireframes
 
